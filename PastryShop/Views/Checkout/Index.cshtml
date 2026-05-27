@@ -1,0 +1,50 @@
+﻿@model PastryShop.Models.CheckoutModel
+
+@{
+    ViewData["Title"] = "Checkout";
+}
+
+<div class="pastry-page">
+
+    <h1>Checkout 🧾</h1>
+
+    <div class="pastry-card">
+
+        <img src="@Model.Image" style="height:220px; object-fit:cover;" />
+
+        <h3>@Model.ProductName</h3>
+
+        <p><strong>Price:</strong> Ksh @Model.Price</p>
+
+        <form method="post" asp-action="PlaceOrder">
+
+            <input type="hidden" asp-for="ProductName" />
+            <input type="hidden" asp-for="Price" />
+            <input type="hidden" asp-for="Image" />
+
+            <div class="form-group">
+                <label>Name</label>
+                <input asp-for="CustomerName" class="form-control" required />
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input asp-for="Phone" class="form-control" placeholder="0712345678" required />
+            </div>
+
+            <div class="form-group">
+                <label>Quantity</label>
+                <input asp-for="Quantity" type="number" min="1" class="form-control" />
+            </div>
+
+            <br />
+
+            <button type="submit" class="buy-btn">
+                Pay with M-Pesa
+            </button>
+
+        </form>
+
+    </div>
+
+</div>

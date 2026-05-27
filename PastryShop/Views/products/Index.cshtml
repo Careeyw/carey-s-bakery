@@ -1,0 +1,16 @@
+﻿@model IEnumerable<PastryShop.Models.Product>
+
+<h1>Our Pastries</h1>
+
+<div>
+    @foreach (var item in Model)
+    {
+        <div style="border:1px solid #ccc; padding:10px; margin:10px;">
+            <h3>@item.ProductName</h3>
+            <p>Category: @item.Category</p>
+            <p>Price: Ksh @item.Price</p>
+            <p>@item.Description</p>
+            <p>Stock: @item.Stock</p>
+        </div>
+    }
+</div>

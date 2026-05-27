@@ -1,0 +1,31 @@
+﻿@model List<CareysBakery.Models.CartItem>
+
+<div class="pastry-page">
+
+    <h1>Your Cart 🛒</h1>
+
+    <div class="pastry-grid">
+
+        @foreach (var item in Model)
+        {
+            <div class="pastry-card">
+
+                <img src="@item.Image"
+                     alt="@item.Name" />
+
+                <h3>@item.Name</h3>
+
+                <p>
+                    Ksh @item.Price
+                </p>
+
+                <p>
+                    Quantity: @item.Quantity
+                </p>
+
+            </div>
+        }
+
+    </div>
+
+</div>

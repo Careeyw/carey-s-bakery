@@ -1,0 +1,65 @@
+﻿@model PastryShop.Models.CheckoutModel
+
+@{
+    ViewData["Title"] = "Checkout";
+}
+
+<div class="checkout-page">
+
+    <h1>Checkout 🛒</h1>
+
+    <div class="checkout-container">
+
+        <!-- PRODUCT SUMMARY -->
+        <div class="checkout-product">
+
+            <img src="@Model.Image" alt="@Model.ProductName" />
+
+            <h2>@Model.ProductName</h2>
+
+            <p>Price: Ksh @Model.Price</p>
+
+        </div>
+
+        <!-- CHECKOUT FORM -->
+        <form method="post" asp-action="PlaceOrder" asp-controller="Checkout">
+
+            <input type="hidden" name="ProductName" value="@Model.ProductName" />
+            <input type="hidden" name="Image" value="@Model.Image" />
+            <input type="hidden" name="Price" value="@Model.Price" />
+
+            <label>Customer Name</label>
+            <input type="text" name="CustomerName" required />
+
+            <label>Phone Number</label>
+            <input type="text" name="PhoneNumber" required />
+
+            <label>Quantity</label>
+            <input type="number" name="Quantity" value="1" min="1" required />
+
+            <!-- TOTAL DISPLAY -->
+            <h3>
+                Total: Ksh <span id="total">@Model.TotalAmount</span>
+            </h3>
+
+            <button type="submit" class="buy-btn">
+                Proceed to Payment (M-Pesa)
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<!-- SIMPLE LIVE TOTAL UPDATE -->
+<script>
+    const price = @Model.Price;
+
+    const qtyInput = document.querySelector("input[name='Quantity']");
+    const totalText = document.getElementById("total");
+
+    qtyInput.addEventListener("input", function () {
+        totalText.innerText = price * this.value;
+    });
+</script>

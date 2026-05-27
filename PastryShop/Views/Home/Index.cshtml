@@ -1,0 +1,480 @@
+﻿```html
+<!-- =========================
+     NAVBAR
+========================= -->
+<div class="topbar">
+
+    <!-- LEFT -->
+    <div class="nav-left">
+
+        <div class="hamburger"
+             onclick="toggleSidebar()">
+            ☰
+        </div>
+
+        <div class="logo">
+            Carey's Bakery 
+        </div>
+
+    </div>
+
+    <!-- CENTER LINKS -->
+    <div class="nav-links">
+
+        <a href="/">home</a>
+
+        <div class="dropdown">
+
+            <button class="dropbtn"
+                    onclick="toggleDropdown()">
+                pastries ▼
+            </button>
+
+            <div id="pastryDropdown"
+                 class="dropdown-content">
+
+                <a href="/Pastries/Index?category=cakes">
+                    Cakes
+                </a>
+
+                <a href="/Pastries/Index?category=donuts">
+                    Donuts
+                </a>
+
+                <a href="/Pastries/Index?category=cookies">
+                    Cookies
+                </a>
+
+                <a href="/Pastries/Index?category=chapatis">
+                    Chapatis
+                </a>
+
+                <a href="/Pastries/Index?category=mandazi">
+                    Mandazi
+                </a>
+
+                <a href="/Pastries/Index?category=croissants">
+                    Croissants
+                </a>
+
+                <a href="/Pastries/Index?category=cinnamon">
+                    Cinnamon Rolls
+                </a>
+
+            </div>
+
+        </div>
+
+        <a href="#about">
+            about us
+        </a>
+
+        <a href="#contact">
+            contact us
+        </a>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="nav-right">
+
+        <div class="search-box">
+            <input id="searchInput"
+                   type="text"
+                   placeholder="Search pastries..." />
+        </div>
+
+        <a href="/Cart"
+           class="cart-icon">
+
+            🛒
+
+        </a>
+
+    </div>
+
+</div>
+<!-- =========================
+     MAIN LAYOUT
+========================= -->
+
+<div class="main-layout">
+
+    <!-- SIDEBAR -->
+
+    <div id="sidebar"
+         class="sidebar">
+
+        <h3>Categories</h3>
+
+        <ul>
+
+            <li class="sidebar-item">
+              chocolate Cakes
+                <img src="/images/chocolate.png" class="hover-image" alt=" chocolate Cakes">
+            </li>
+
+            <li class="sidebar-item">
+                Cupcakes
+                <img src="/images/cupcake.jpg" class="hover-image" alt="Cupcakes">
+            </li>
+
+            <li class="sidebar-item">
+                Donuts
+                <img src="/images/donut.jpg" class="hover-image" alt="Donuts">
+            </li>
+
+            <li class="sidebar-item">
+                Cookies
+                <img src="/images/cookies.webp" class="hover-image" alt="Cookies">
+            </li>
+
+            <li class="sidebar-item">
+                Graduation Cakes
+                <img src="/images/grad.jpg" class="hover-image" alt="Graduation cake Cake">
+            </li>
+
+            <li class="sidebar-item">
+                Wedding and birthday Cakes
+                <img src="/images/weddingcak.jpg" class="hover-image" alt="Wedding and birthday Cakes">
+            </li>
+
+            <li class="sidebar-item">
+                Croissants
+                <img src="/images/croissants.jpg" class="hover-image" alt="Croissants">
+            </li>
+
+            <li class="sidebar-item">
+                Cinnamon rolls
+                <img src="/images/cinnamonrolls.jpg" class="hover-image" alt=" Cinnamon rolls">
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- CONTENT -->
+
+    <div class="content">
+
+        <!-- =========================
+             WELCOME BOOK
+        ========================= -->
+
+        <div class="welcome-book">
+
+            <div class="page page-back"></div>
+
+            <div class="page page-middle"></div>
+
+            <div class="page page-front">
+
+                <h1>
+                    Welcome to Carey's Bakery 
+                </h1>
+
+                <p>
+                    Sweet cravings deserve
+                    sweet memories.
+
+                    Discover freshly baked cakes,
+                    cookies, donuts and pastries
+                    crafted with love, warmth
+                    and irresistible sweetness.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- =========================
+             SLIDER SECTION
+        ========================= -->
+
+        <div class="slider-section">
+
+            <!-- SLIDER -->
+
+            <div class="slider">
+
+                <img class="slide active"
+                     src="/images/chocolate.png"
+                     alt="Chocolate Cake"
+                     data-title="Chocolate Cake"
+                     data-description="Rich chocolate flavour with deep sweetness that satisfies cravings." />
+
+                <img class="slide"
+                     src="/images/cupcake.jpg"
+                     alt="Vanilla Cupcake"
+                     data-title="Vanilla Cupcake"
+                     data-description="Soft fluffy cupcake with creamy sweetness." />
+
+                <img class="slide"
+                     src="/images/donut.jpg"
+                     alt="Classic Donut"
+                     data-title="Classic Donut"
+                     data-description="Light sugary donut for quick cravings." />
+
+                <img class="slide"
+                     src="/images/donuts.webp"
+                     alt="Assorted Donuts"
+                     data-title="Assorted Donuts"
+                     data-description="Colorful donuts with rich toppings." />
+
+                <img class="slide"
+                     src="/images/weddingcak.jpg"
+                     alt="Wedding Cake"
+                     data-title="Wedding Cake"
+                     data-description="Elegant layered cake for celebrations." />
+
+                <img class="slide"
+                     src="/images/cookies.webp"
+                     alt="Cookies"
+                     data-title="Cookies"
+                     data-description="Crunchy buttery cookies full of flavour." />
+
+                <img class="slide"
+                     src="/images/grad.jpg"
+                     alt="Graduation Cake"
+                     data-title="Graduation Cake"
+                     data-description="Beautiful graduation themed cake full of flavour." />
+
+                <img class="slide"
+                     src="/images/croissants.jpg"
+                     alt="Croissants"
+                     data-title="Croissants"
+                     data-description="Crunchy on the outside, soft on the inside." />
+
+
+                <img class="slide"
+                     src="/images/cinnamonrolls.jpg"
+                     alt="Cinnamon rolls"
+                     data-title="Cinnamon rolls"
+                     data-description="soft and creamy full of flavour" />
+
+            </div>
+
+            <!-- STICKY NOTE -->
+
+            <div class="cake-note">
+
+                <div class="note-glitter glitter-1"></div>
+                <div class="note-glitter glitter-2"></div>
+                <div class="note-glitter glitter-3"></div>
+
+                <h2 id="cakeTitle">
+                    Chocolate Cake
+                </h2>
+
+                <p id="cakeDescription">
+                    Rich chocolate flavour
+                    with deep sweetness
+                    that satisfies cravings.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- =========================
+             STYLISH QUOTE CARD
+        ========================= -->
+
+        <div class="quote-wrapper">
+
+            <div class="quote-card reveal">
+
+                <blockquote>
+                    “Cakes are special.
+                    Every birthday,
+                    every celebration ends
+                    with something sweet,
+                    a cake and people remember.
+                    It's all about the memories.”
+                </blockquote>
+
+                <h4>
+                    — Buddy Valastro
+                </h4>
+
+            </div>
+
+        </div>
+
+        <!-- =========================
+             ABOUT + CONTACT
+        ========================= -->
+
+        <div class="bottom-cards">
+
+            <section id="about"
+                     class="info-card">
+
+                <h2>
+                    About Us 🍪
+                </h2>
+
+                <p>
+                    Welcome to Carey's Bakery —
+                    where sweetness meets memories.
+
+                    We bake cakes, donuts,
+                    cookies, mandazi,
+                    croissants, chapatis,
+                    cinnamon rolls and pastries
+                    crafted with love and
+                    irresistible flavour.
+                </p>
+
+            </section>
+
+            <section id="contact"
+                     class="info-card">
+
+                <h2>
+                    Contact Us 📞
+                </h2>
+
+                <p>
+                    <strong>Phone:</strong>
+                    +254 718233961
+                </p>
+
+                <p>
+                    <strong>Email:</strong>
+                    careysbakery@gmail.com
+                </p>
+
+                <p>
+                    <strong>Location:</strong>
+                    Nairobi, Kenya
+                </p>
+
+            </section>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     SLIDER SCRIPT
+========================= -->
+
+<script>
+
+    let current = 0;
+
+    const slides =
+        document.querySelectorAll(".slide");
+
+    const title =
+        document.getElementById("cakeTitle");
+
+    const description =
+        document.getElementById("cakeDescription");
+
+    function nextSlide() {
+
+        slides[current]
+            .classList.remove("active");
+
+        current++;
+
+        if (current >= slides.length) {
+            current = 0;
+        }
+
+        slides[current]
+            .classList.add("active");
+
+        title.innerText =
+            slides[current]
+            .dataset.title;
+
+        description.innerText =
+            slides[current]
+            .dataset.description;
+    }
+
+    setInterval(nextSlide, 3000);
+
+</script>
+
+<!-- =========================
+     QUOTE REVEAL
+========================= -->
+
+<script>
+
+    function revealOnScroll() {
+
+        const reveals =
+            document.querySelectorAll(".reveal");
+
+        reveals.forEach(item => {
+
+            const top =
+                item.getBoundingClientRect().top;
+
+            const windowHeight =
+                window.innerHeight;
+
+            if (top < windowHeight - 120) {
+
+                item.classList.add("show");
+            }
+        });
+    }
+
+    window.addEventListener(
+        "scroll",
+        revealOnScroll
+    );
+
+    revealOnScroll();
+
+</script>
+
+<!-- =========================
+     SIDEBAR TOGGLE
+========================= -->
+
+<script>
+
+    function toggleSidebar() {
+
+        document
+            .getElementById("sidebar")
+            .classList.toggle("active");
+    }
+
+</script>
+```
+<script>
+
+    function toggleDropdown() {
+
+        document
+            .getElementById("pastryDropdown")
+            .classList.toggle("show");
+    }
+
+    /* CLOSE WHEN USER CLICKS OUTSIDE */
+
+    window.onclick = function (event) {
+
+        if (!event.target.matches('.dropbtn')) {
+
+            const dropdown =
+                document.getElementById("pastryDropdown");
+
+            if (dropdown.classList.contains('show')) {
+
+                dropdown.classList.remove('show');
+            }
+        }
+    }
+
+</script>
